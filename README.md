@@ -78,22 +78,7 @@ Paint comes with Windows. Right-click a page and choose Edit with Paint.
 - [.NET 9 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 - Microsoft Paint (pre-installed on all Windows PCs)
 
-### Build from Source
-
-```bash
-git clone https://github.com/atharvpawar16/APDocsStudio.git
-cd APDocsStudio
-dotnet build APDocsStudio.sln
-dotnet run --project APDocsStudio.csproj
-```
-
----
-
-## Run it
-
-You need Windows 10 or 11 (64-bit), the [.NET 9 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) and Microsoft Paint.
-
-To build from source:
+### Build and run from source
 
 ```bash
 git clone https://github.com/atharvpawar16/APDocsStudio.git
